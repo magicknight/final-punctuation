@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the versioned preprint listed below."
+title: "Final Punctuation and the Last Token in Decoder-Based Classification"
+authors:
+  - family-names: Liang
+    given-names: Zhihua
+    affiliation: Independent Researcher
+version: "1.0.0"
+date-released: 2026-12-23
+url: "https://github.com/magicknight/final-punctuation/releases/tag/v1.0.0"
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: Liang
+      given-names: Zhihua
+  title: "Final Punctuation and the Last Token in Decoder-Based Classification"
+  year: 2026
+  notes: "Research preprint, version 1.0.0"
+  url: "https://github.com/magicknight/final-punctuation/releases/tag/v1.0.0"
